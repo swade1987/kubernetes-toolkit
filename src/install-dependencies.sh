@@ -32,7 +32,7 @@ curl -sL https://github.com/open-policy-agent/conftest/releases/download/v${CONF
 tar xz && mv conftest /usr/local/bin/conftest
 conftest --version
 
-FLUX=2.10.0
+FLUX=2.10.1
 printf "\nDownloading flux %s\n" "${FLUX}"
 curl -sL https://github.com/fluxcd/flux2/releases/download/v${FLUX}/flux_${FLUX}_linux_amd64.tar.gz | \
 tar xz && mv flux /usr/local/bin/flux
@@ -104,7 +104,7 @@ printf "\nFetching flux json schemas for v%s\n" "${FLUX}"
 mkdir -p /tmp/flux-schemas/master-standalone-strict
 curl -sL https://github.com/fluxcd/flux2/releases/download/v${FLUX}/crd-schemas.tar.gz | tar zxf - -C /tmp/flux-schemas/master-standalone-strict
 
-FLUX_OPERATOR=0.62.1
+FLUX_OPERATOR=0.63.1
 printf "\nFetching flux operator json schemas for v%s\n" "${FLUX_OPERATOR}"
 mkdir -p /tmp/flux-operator-schemas/master-standalone-strict
 curl -sL https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v${FLUX_OPERATOR}/crd-schemas.tar.gz | tar zxf - -C /tmp/flux-operator-schemas/master-standalone-strict
