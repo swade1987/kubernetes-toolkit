@@ -13,7 +13,7 @@ Images are published to [GitHub Container Registry](https://github.com/swade1987
 docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 ```
 
-`eu.gcr.io/swade1987/kubernetes-toolkit` was retired on 7 December 2026. Every tag that was published there is on `ghcr.io` with the same digest, so switching is a hostname change, not a version change.
+`eu.gcr.io/swade1987/kubernetes-toolkit` was retired on 29 November 2026. Every tag that was published there is on `ghcr.io` with the same digest, so switching is a hostname change, not a version change.
 
 ## Included Tools/Schemas
 
