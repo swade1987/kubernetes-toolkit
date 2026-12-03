@@ -71,12 +71,6 @@ jobs:
             echo "Checking version: $VERSION"
 
             if [[ "$VERSION" > "$CURRENT" ]]; then
-              if [[ "${{ steps.prs.outputs.versions }}" != "none" ]] && \
-                 echo "${{ steps.prs.outputs.versions }}" | grep -q "^${VERSION}$"; then
-                echo "Version ${VERSION} already has an open PR"
-                continue
-              fi
-
               echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
               echo "Found new version to update to: ${VERSION}"
               break
