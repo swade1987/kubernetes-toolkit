@@ -29,7 +29,7 @@ docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 - [pluto](https://github.com/FairwindsOps/pluto) (v5.24.6)
 
 ### Container Tools
-- [trivy](https://github.com/aquasecurity/trivy) (v0.76.2)
+- [trivy](https://github.com/aquasecurity/trivy) (v0.77.0)
 
 ### GitOps & Service Mesh
 - [flux](https://github.com/fluxcd/flux2) (v2.10.1)
