@@ -21,7 +21,7 @@ docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 - [kubectl](https://kubernetes.io/docs/reference/kubectl/) (version passed as build argument)
 - [kustomize](https://github.com/kubernetes-sigs/kustomize) (v5.8.1)
 - [Helm](https://github.com/helm/helm) (v4.3.1) - pinned to flux version
-- [helm-docs](https://github.com/norwoodj/helm-docs) (v1.14.2)
+- [helm-docs](https://github.com/norwoodj/helm-docs) (v1.15.1)
 
 ### Validation & Testing
 - [kubeconform](https://github.com/yannh/kubeconform) (v0.8.0)

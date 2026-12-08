@@ -62,7 +62,7 @@ jq --version
 # Install Python 3 and additional libraries
 apk add --update --no-cache python3 gcc libxslt-dev libxml2-dev libxml2 libxslt build-base python3-dev nodejs npm
 
-HELM_DOCS=1.14.2
+HELM_DOCS=1.15.1
 printf "\nDownloading helm-docs %s\n" "${HELM_DOCS}"
 curl -sL https://github.com/norwoodj/helm-docs/releases/download/v${HELM_DOCS}/helm-docs_${HELM_DOCS}_Linux_x86_64.tar.gz | \
 tar xz && mv helm-docs /usr/local/bin/helm-docs
