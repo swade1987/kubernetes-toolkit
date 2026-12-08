@@ -41,7 +41,7 @@ docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 - [jq](https://github.com/stedolan/jq) (v1.7.1)
 
 ### Development & Linting Tools
-- [shellcheck](https://github.com/koalaman/shellcheck) (v0.11.0)
+- [shellcheck](https://github.com/koalaman/shellcheck) (v0.12.0)
 - [jsonlint](https://github.com/zaach/jsonlint) (v1.6.3)
 
 ### Schema Support
