@@ -4,7 +4,7 @@ on:
   pull_request:
 
 env:
-  KUBERNETES_VERSION: 1.37.3
+  KUBERNETES_VERSION: 1.37.4
 
 concurrency:
   group: build-${{ github.ref }}
