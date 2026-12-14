@@ -20,7 +20,7 @@ docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 ### Core Kubernetes Tools
 - [kubectl](https://kubernetes.io/docs/reference/kubectl/) (version passed as build argument)
 - [kustomize](https://github.com/kubernetes-sigs/kustomize) (v5.8.1)
-- [Helm](https://github.com/helm/helm) (v4.3.1) - pinned to flux version
+- [Helm](https://github.com/helm/helm) (v4.3.3) - pinned to flux version
 - [helm-docs](https://github.com/norwoodj/helm-docs) (v1.15.1)
 
 ### Validation & Testing
@@ -32,7 +32,7 @@ docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 - [trivy](https://github.com/aquasecurity/trivy) (v0.77.0)
 
 ### GitOps & Service Mesh
-- [flux](https://github.com/fluxcd/flux2) (v2.10.1)
+- [flux](https://github.com/fluxcd/flux2) (v2.10.2)
 - [flux operator](https://github.com/controlplaneio-fluxcd/flux-operator) (v0.64.0)
 - [istioctl](https://github.com/istio/istio) (v1.32.1)
 
