@@ -26,7 +26,7 @@ docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 ### Validation & Testing
 - [kubeconform](https://github.com/yannh/kubeconform) (v0.8.0)
 - [conftest](https://github.com/open-policy-agent/conftest) (v0.71.1)
-- [pluto](https://github.com/FairwindsOps/pluto) (v5.24.6)
+- [pluto](https://github.com/FairwindsOps/pluto) (v5.24.7)
 
 ### Container Tools
 - [trivy](https://github.com/aquasecurity/trivy) (v0.77.0)
