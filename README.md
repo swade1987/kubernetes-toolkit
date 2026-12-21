@@ -34,7 +34,7 @@ docker pull ghcr.io/swade1987/kubernetes-toolkit:<version>
 ### GitOps & Service Mesh
 - [flux](https://github.com/fluxcd/flux2) (v2.10.2)
 - [flux operator](https://github.com/controlplaneio-fluxcd/flux-operator) (v0.65.0)
-- [istioctl](https://github.com/istio/istio) (v1.32.1)
+- [istioctl](https://github.com/istio/istio) (v1.32.2)
 
 ### Configuration Processing
 - [yq](https://github.com/mikefarah/yq) (v4.44.3)
